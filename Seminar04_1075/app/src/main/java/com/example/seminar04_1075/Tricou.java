@@ -3,9 +3,17 @@ package com.example.seminar04_1075;
 import android.os.Parcel;
 import android.os.Parcelable;
 
+import androidx.room.Entity;
+import androidx.room.PrimaryKey;
+
 import java.io.Serializable;
 
+@Entity(tableName = "Tricouri")
 public class Tricou implements Parcelable {
+
+    //pt db trb pk
+    @PrimaryKey(autoGenerate = true)
+    private int id;
     private String marca;         // preluat din EditText
     private String marime; // preluat din RadioButton
     private boolean esteNou;      // preluat din Switch
@@ -74,4 +82,13 @@ public class Tricou implements Parcelable {
     public float getRating() {
         return rating;
     }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
 }

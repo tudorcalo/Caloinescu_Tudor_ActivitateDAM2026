@@ -1,5 +1,6 @@
 package com.example.seminar04_1075;
 
+
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.Parcelable;
@@ -19,6 +20,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import java.util.ArrayList;
+import java.util.List;
 
 public class ActivitateListare extends AppCompatActivity {
 
@@ -38,13 +40,27 @@ public class ActivitateListare extends AppCompatActivity {
         });
 
 
-        listaPrimita = getIntent().getParcelableArrayListExtra("lista_tricouri");
+        // doar pt dbList
+//        listaPrimita = getIntent().getParcelableArrayListExtra("lista_tricouri");
+            listaPrimita = new ArrayList<>();
+
+
+        // lista db
+        List<Tricou> dbLista=  MainActivity.database.getTricouDAO().getAllTricouri();
+        listaPrimita.addAll(dbLista);
 
         if (listaPrimita == null) {
             listaPrimita = new ArrayList<>();
         }
 
         adapter = new TricouAdapter(listaPrimita, getApplicationContext(), R.layout.item_layout);
+
+
+
+
+
+
+
 
 //
 //        ArrayAdapter<Tricou> adapter = new ArrayAdapter<>(
@@ -73,8 +89,18 @@ public class ActivitateListare extends AppCompatActivity {
         listView.setOnItemLongClickListener(new AdapterView.OnItemLongClickListener() {
             @Override
             public boolean onItemLongClick(AdapterView<?> parent, View view, int position, long id) {
+
+                Tricou tricouSters = listaPrimita.get(position);
+
+
                 listaPrimita.remove(position);
                 adapter.notifyDataSetChanged();
+
+
+
+                new Thread(() -> {
+                    MainActivity.database.getTricouDAO().delete(tricouSters);
+                }).start();
                 return true;
             }
         });
@@ -97,8 +123,18 @@ public class ActivitateListare extends AppCompatActivity {
         super.onActivityResult(requestCode, resultCode, data);
         if (resultCode == RESULT_OK && data != null) {
             if (requestCode == 209) {
-                listaPrimita.set(idModificat, data.getParcelableExtra("Tricou"));
+
+                Tricou tricouModificat = data.getParcelableExtra("Tricou");
+
+                listaPrimita.set(idModificat, tricouModificat);
                 adapter.notifyDataSetChanged();
-            }
-        }}
+
+
+                // pt db
+                new Thread(() ->
+                {
+                    MainActivity.database.getTricouDAO().update(tricouModificat);
+                }).start();
+
+            }}}
 }

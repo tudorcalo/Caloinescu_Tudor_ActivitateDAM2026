@@ -78,26 +78,4 @@ public class ActivitateFormular extends AppCompatActivity {
 
     }
 
-//    public void culegeDate(View view) {
-//        EditText et = findViewById(R.id.nume_et);
-//        CheckBox cb = findViewById(R.id.esteZi_CB);
-//        Spinner sp = findViewById(R.id.spinnerMarimi);
-//        RatingBar rat = findViewById(R.id.rating);
-//
-//        String nume = et.getText().toString();
-//        Boolean esteNou = cb.isChecked();
-//        String marime = sp.getSelectedItem().toString();
-//        float rating = rat.getRating();
-//
-//        Tricou tricou = new Tricou(nume, marime, esteNou, rating);
-//        Intent it = new Intent();
-//
-//        Bundle bundle = new Bundle();
-//        bundle.putSerializable("Tricou", tricou);
-//        it.putExtras(bundle);
-//
-//        setResult(RESULT_OK, it);
-//        finish();
-//
-//    }
 }

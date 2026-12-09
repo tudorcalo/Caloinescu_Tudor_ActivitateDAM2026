@@ -20,12 +20,15 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.room.Room;
 
 import java.util.ArrayList;
 import java.util.List;
 
 public class MainActivity extends AppCompatActivity {
 
+
+    public static TricouDatabase database;
     List<Tricou> lista = new ArrayList<>();
 
     @Override
@@ -69,13 +72,22 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
+
+
+        // pt db
+        database = Room.databaseBuilder(
+                this,
+                TricouDatabase.class,
+                "TricouDatabase"
+        ).allowMainThreadQueries().build();
+
     }
 
 
     @Override
-    public void onActivityResult(int requestCode, int resultCode, @Nullable Intent data, @NonNull ComponentCaller caller)
+    public void onActivityResult(int requestCode, int resultCode, @Nullable Intent data)
     {
-        super.onActivityResult(requestCode, resultCode, data, caller);
+        super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == 1 && resultCode == RESULT_OK && data != null)
         {
             Tricou tr = (Tricou) data.getParcelableExtra("Tricou");
@@ -85,6 +97,9 @@ public class MainActivity extends AppCompatActivity {
                 text.setText(tr.toString());
                 Toast.makeText(this, tr.toString(), LENGTH_LONG).show();
                 lista.add(tr);
+
+                // pt DB
+                database.getTricouDAO().insertTricou(tr);
 
             }
 
