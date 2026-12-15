@@ -75,11 +75,8 @@ public class MainActivity extends AppCompatActivity {
 
 
         // pt db
-        database = Room.databaseBuilder(
-                this,
-                TricouDatabase.class,
-                "TricouDatabase"
-        ).allowMainThreadQueries().build();
+        database = Room.databaseBuilder(this, TricouDatabase.class,
+                "TricouDatabase").allowMainThreadQueries().build();
 
     }
 

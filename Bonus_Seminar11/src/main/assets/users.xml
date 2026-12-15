@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+    <user>
+        <id>1</id>
+        <username>Bretttttttttt</username>
+        <email>Sincere@april.biz</email>
+        <address>
+            <city>Gwenborough</city>
+            <geo>
+                <lng>81.1496</lng>
+            </geo>
+        </address>
+    </user>
+
+    <user>
+        <id>2</id>
+        <username>Antonette</username>
+        <email>Shanna@melissa.tv</email>
+        <address>
+            <city>Wisokyburgh</city>
+            <geo>
+                <lng>-34.4618</lng>
+            </geo>
+        </address>
+    </user>
+
+    <user>
+        <id>3</id>
+        <username>Samantha</username>
+        <email>Nathan@yesenia.net</email>
+        <address>
+            <city>McKenziehaven</city>
+            <geo>
+                <lng>-164.2990</lng>
+            </geo>
+        </address>
+    </user>
+</users>

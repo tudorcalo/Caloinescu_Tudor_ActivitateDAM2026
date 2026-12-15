@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+<!--    <Button-->
+<!--        android:id="@+id/btnJSON1"-->
+<!--        android:text="Parsare CursValutar"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content" />-->
+
+    <EditText
+        android:id="@+id/useriET"
+        android:hint="Ex: id = 5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+
+    <Button
+        android:id="@+id/btnJSON2"
+        android:text="Parsare Useri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <ListView
+        android:id = "@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btn_salveazadate"
+        android:layout_width="match_parent"
+        android:text="@string/salveaza_date"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btn_incarcadate"
+        android:layout_width="match_parent"
+        android:text="@string/incarca_date_din_db_filtru"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btnUpdate"
+        android:layout_width="match_parent"
+        android:text="@string/actualizeaza_date"
+        android:layout_height="wrap_content" />
+
+
+    <ListView
+        android:id = "@+id/listViewUseri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+
+</LinearLayout>

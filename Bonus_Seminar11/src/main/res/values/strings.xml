@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Bonus_Seminar11</string>
+    <string name="salveaza_date">Salveaza Date</string>
+    <string name="incarca_date_din_db_filtru">Incarca Date din DB + filtru</string>
+    <string name="actualizeaza_date">Actualizeaza date</string>
+</resources>
