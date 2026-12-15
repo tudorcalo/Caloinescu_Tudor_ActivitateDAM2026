@@ -3,6 +3,7 @@ package com.example.bonus_seminar11;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.util.Log;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
@@ -178,7 +179,7 @@ public class MainActivity extends AppCompatActivity {
                 // PARSARE XML
                 try
                 {
-                    BufferedReader reader = new BufferedReader(
+                      BufferedReader reader = new BufferedReader(
                             new InputStreamReader(
                                     getAssets().open("users.xml")));
 
@@ -212,7 +213,7 @@ public class MainActivity extends AppCompatActivity {
 
 
 
-        
+
 
         Button btnSalveaza = findViewById(R.id.caloinescu_tudor_btn_salveazadate);
         btnSalveaza.setOnClickListener(v ->

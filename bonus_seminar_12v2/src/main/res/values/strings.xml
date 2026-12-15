@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bonus_Seminar_12v2</string>
+    <string name="incarca_fisier">incarca fisier</string>
+    <string name="salveaza_date_in_db">Salveaza date in db</string>
+    <string name="incarca_din_db">incarca din db</string>
+    <string name="gestionare_stoc">Gestionare stoc</string>
+</resources>

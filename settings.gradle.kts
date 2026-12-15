@@ -23,3 +23,5 @@ include(":Seminar04_1075:app")
 
 include(":Seminar09_1075")
 include(":bonus_seminar11")
+include(":bonus_seminar12")
+include(":bonus_seminar_12v2")

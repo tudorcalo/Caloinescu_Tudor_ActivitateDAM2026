@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btn1"
+        android:layout_width="match_parent"
+        android:text="@string/incarca_fisier"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btn2"
+        android:layout_width="match_parent"
+        android:text="@string/salveaza_date"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btn3"
+        android:layout_width="match_parent"
+        android:text="@string/incarca_date_din_db"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/caloinescu_tudor_btn4"
+        android:layout_width="match_parent"
+        android:text="@string/statistica_activitate"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:hint="@string/pret_min"
+        android:id="@+id/caloinescu_tudor_et"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/caloinescu_tudor_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+
+</LinearLayout>

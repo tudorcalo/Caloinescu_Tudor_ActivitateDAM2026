@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+    <carte cod="B01"><titlu>Ion</titlu><autor>Liviu Rebreanu</autor><pret>39.90</pret><stoc>8</stoc></carte>
+    <carte cod="B02"><titlu>Morometii</titlu><autor>Marin Preda</autor><pret>49.50</pret><stoc>3</stoc></carte>
+    <carte cod="B03"><titlu>Enigma Otiliei</titlu><autor>George Calinescu</autor><pret>35.00</pret><stoc>12</stoc></carte>
+    <carte cod="B04"><titlu>Baltagul</titlu><autor>Mihail Sadoveanu</autor><pret>29.90</pret><stoc>0</stoc></carte>
+    <carte cod="B05"><titlu>Maitreyi</titlu><autor>Mircea Eliade</autor><pret>42.00</pret><stoc>5</stoc></carte>
+    <carte cod="B06"><titlu>Patul lui Procust</titlu><autor>Camil Petrescu</autor><pret>55.00</pret><stoc>2</stoc></carte>
+    <carte cod="B07"><titlu>Craii de Curtea-Veche</titlu><autor>Mateiu Caragiale</autor><pret>32.50</pret><stoc>10</stoc></carte>
+    <carte cod="B08"><titlu>Romanul adolescentului miop</titlu><autor>Mircea Eliade</autor><pret>37.00</pret><stoc>4</stoc></carte>
+</biblioteca>
